@@ -1,0 +1,17 @@
+{
+ "name": "semib_iomatch",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "closed-set test top-1 (30 seen classes)",
+ "value": 0.9227,
+ "chance": 0.893,
+ "first10_loss": 2.10894,
+ "last10_loss": 0.29234,
+ "gpu_h": 0.04,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:34",
+ "notes": "IOMatch (Li et al. 2023): ClsNet with one-vs-all heads; closed-set FixMatch (0.95); the open-set target of every unlabelled crop = [p_k * q_k (inlier), 1 - sum] from the weak view (no threshold, K+1 classes), a (K+1)-way projection head trained on the strong view (weight 1); OVA heads on the labelled (OpenMatch loss); 30 seen classes, 2232 labelled, 24484 unlabelled (0.179 unseen), 4000 steps; seed 777"
+}
